@@ -2,9 +2,7 @@ import React from 'react'
 
 const login = () => {
   return (
-    <div>
-        <div className='border-[2px]'></div>
-    </div>
+    <div>login</div>
   )
 }
 
