@@ -1,9 +1,9 @@
 import React from 'react'
 
-const sample = () => {
+const Sample = () => {
   return (
     <div>sample</div>
   )
 }
 
-export default sample
+export default Sample

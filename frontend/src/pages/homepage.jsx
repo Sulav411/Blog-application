@@ -1,6 +1,6 @@
 import React from 'react'
 
-const homepage = () => {
+const Homepage = () => {
   return (
     <div>
          <div className="font-sans bg-[#fafafa] text-[#333] leading-relaxed">
@@ -53,7 +53,7 @@ const homepage = () => {
               <img
                 src="https://t4.ftcdn.net/jpg/03/84/55/29/360_F_384552930_zPoe9zgmCF7qgt8fqSedcyJ6C6Ye3dFs.jpg"
                 alt="Main post"
-                className="w-full h-[240px] object-cover"
+                className="w-full h-60 object-cover"
               />
               <div className="text-sm font-semibold text-[#7f56d9] mt-4 mx-5 mb-1">
                 Olivia Rhye • 20 Jan 2022
@@ -132,4 +132,4 @@ const homepage = () => {
   )
 }
 
-export default homepage
+export default Homepage

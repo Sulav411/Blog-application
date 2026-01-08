@@ -1,9 +1,9 @@
 import React from 'react'
 
-const samplepage = () => {
+const Samplepage = () => {
   return (
     <div>samplepage</div>
   )
 }
 
-export default samplepage
+export default Samplepage
