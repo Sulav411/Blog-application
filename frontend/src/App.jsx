@@ -1,7 +1,11 @@
 import React from "react";
+import { Routes, Route } from "react-router-dom";
+
 
 const App = () => {
-  return <h1>Let's start</h1>;
+  return (
+    <div></div>
+  );
 };
 
 export default App;
