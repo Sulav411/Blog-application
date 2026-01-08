@@ -15,7 +15,16 @@ const Login = () => {
                     <label className="block text-gray-700 mb-2 text-[17px] font-semibold" >Password</label>
                     <input className="w-full px-3 py-2 border rounded-[8px] outline-none" type="password" id="password" name="password" placeholder='Enter your password' required />
                 </div>
-                <button className="w-full bg-[#7F56D9] text-white py-2 rounded-[8px] hover:bg-[#463272]" type="submit"><a href="/" className='text-[16px]'>Login</a>
+                <div className='flex justify-between'>
+                    <label>
+                    <input type="checkbox" id='rememberme' />
+                    <span className="ml-1 ">Remember me</span>
+                </label>
+                    <div>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+                </div>
+                <button className="w-full bg-[#7F56D9] text-white py-2 rounded-[8px] hover:bg-[#463272] mt-4" type="submit"><a href="/" className='text-[16px]'>Login</a>
                 </button>
                 <div className='text-center mt-2.5'>Don't have an account? <a href="/signup" className="text-[#7F56D9] hover:underline">Sign Up</a></div>
             </form>
