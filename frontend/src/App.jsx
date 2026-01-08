@@ -1,7 +1,14 @@
 import React from "react";
-
+import login from "./pages/login";
 const App = () => {
-  return <h1>Let's start</h1>;
+  return (
+    <>
+  
+    <Routes>
+      <Route path="/Login" components={<login />} />
+    </Routes>
+    </>
+  )
 };
 
 export default App;
