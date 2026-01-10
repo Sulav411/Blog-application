@@ -1,6 +1,6 @@
-import React from 'react'
+import React from "react";
 
-const homepage = () => {
+const Homepage = () => {
   return (
     <div>
         <div className="font-inter bg-[#fafafa] text-[#333] leading-relaxed">
@@ -83,6 +83,7 @@ const homepage = () => {
                 </span>
               </div>
             </div>
+          </div>
 
             {/* SIDE POSTS */}
             <div className="flex flex-col gap-8">
@@ -143,62 +144,34 @@ const homepage = () => {
                     </span>
                   </div>
                 </div>
-              </div>
 
+                <div className="side-post grid grid-cols-[160px_1fr] gap-5 bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-all duration-300">
+                  <img
+                    src="https://i.ytimg.com/vi/_YDS9IjuRc4/hq720.jpg"
+                    alt="Post"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="flex flex-col justify-center">
+                    <div className="text-sm font-semibold text-[#7f56d9] mt-4 mx-5 mb-1">
+                      Lana Steiner • 18 Jan 2022
+                    </div>
+                    <h4 className="text-lg font-semibold text-[#1e293b] mt-2 mr-3">
+                      Building your API Stack
+                    </h4>
+                    <p className="text-sm text-[#555] mt-2 pr-8 pb-8">
+                      The rise of RESTful APIs has been met by a rise in tools
+                      for creating and managing them.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
-      {/* SECOND PAGE */}
-      <div className="max-w-[1280px] mx-auto mb-20">
-        <h3 className="text-[24px] font-bold mb-8 text-[#1e293b]">
-          All blog post
-        </h3>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {/* CARD TEMPLATE REUSED */}
-          {[
-            {
-              img: "https://www.atlasandboots.com/wp-content/uploads/2019/05/ama-dablam2-most-beautiful-mountains-in-the-world.jpg",
-              author: "Alec Whitten • 17 Jan 2022",
-              title: "Bill Walsh leadership lessons",
-              text: "Like to know the secrets of transforming a 2–14 team into a 3x Super Bowl winning Dynasty?",
-              tags: ["Leadership", "Management"],
-            },
-            {
-              img: "https://images.prismic.io/wildgoose/3a553239-8fde-489a-9ae2-cda33cee940b_team-meeting-games-for-the-office.webp",
-              author: "Demi Wilkinson • 16 Jan 2022",
-              title: "PM mental models",
-              text: "Mental models are simple expressions of complex processes or relationships.",
-              tags: ["Product", "Research", "Frameworks"],
-            },
-          ].map((post, i) => (
-            <div
-              key={i}
-              className="bg-white rounded-2xl overflow-hidden shadow-md hover:-translate-y-1 hover:shadow-lg transition"
-            >
-              <img src={post.img} alt="" className="w-full h-[200px] object-cover" />
-              <div className="p-4">
-                <div className="text-sm font-semibold text-[#7f56d9]">
-                  {post.author}
-                </div>
-                <h3 className="text-[20px] font-bold text-[#111827] mt-2">
-                  {post.title}
-                </h3>
-                <p className="text-[15px] text-[#555] mt-2">
-                  {post.text}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
     </div>
-  
-   </div>
-  )
-}
+  );
+};
 
-export default homepage
+export default Homepage;
