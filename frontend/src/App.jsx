@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom";
-import Login from "./pages/Login.jsx";
+import Login from "./pages/Loginpage.jsx";
 import Homepage from "./pages/Homepage.jsx";
-import Samplepage from "./pages/Samplepage.jsx";
+import Signuppage from "./pages/Signup.jsx";
 
 
 const App = () => {
@@ -9,6 +9,7 @@ const App = () => {
    <Routes>
       <Route path="/" element={<Homepage/>} />
       <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signuppage />} />
       <Route path="/sample" element={<Samplepage />} />
     </Routes>
   );

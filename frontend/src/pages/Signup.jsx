@@ -1,11 +1,11 @@
 import React from 'react'
 
-const signuppage = () => {
+const Signuppage = () => {
   return (
     <div>
       <div className="min-h-screen bg-gray-50 flex items-center justify-center px-4">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-sm p-8">
-        
+
         {/* Header */}
         <div className="mb-8 text-center">
           <h1 className="text-2xl font-semibold text-gray-900">
@@ -18,7 +18,7 @@ const signuppage = () => {
 
         {/* Form */}
         <form className="space-y-5">
-          
+
           {/* Full Name */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
@@ -112,4 +112,4 @@ const signuppage = () => {
   )
 }
 
-export default signuppage
+export default Signuppage
