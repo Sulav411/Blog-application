@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const NewTodo = () => {
+const NewTodo = ({onAddTodo}) => {
   const [todoText, setTodoText] = useState("");
   const [isDisabled, setIsDisabled] = useState(true);
   function saveTodoHandler() {
@@ -9,7 +9,7 @@ const NewTodo = () => {
       return;
     }
     //save the data logic
-    console.log(todoText);
+    onAddTodo(todoText);
     // reset form
     setTodoText("");
   }
