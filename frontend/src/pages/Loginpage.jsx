@@ -15,7 +15,7 @@ const Login = () => {
     <>
       <div className="flex items-center justify-center h-screen">
         <div className="bg-white p-8 rounded-[10px] shadow-[8px_8px_40px_rgba(0,0,0,0.1)]  h-112 w-100 ">
-          <h2 className="text-[35px] font-bold mb-6 text-center">Login</h2>
+          <h2 className="text-[35px] font-bold mb-6 text-center text-[#7f56d9]">Login</h2>
           <form>
             <div className="mb-4">
               <label className="block text-gray-700 mb-2 text-[17px] font-semibold">
@@ -34,8 +34,9 @@ const Login = () => {
               <label className="block text-gray-700 mb-2 text-[17px] font-semibold">
                 Password
               </label>
-              <input
-                className="w-full px-3 py-2 border rounded-lg outline-none"
+              <div className="flex border rounded-lg justify-between items-center pr-2">
+                <input
+                className="w-full px-3 py-2  rounded-lg outline-none"
                 type={showPassword ? "text" : "password"}
                 id="password"
                 name="password"
@@ -46,8 +47,10 @@ const Login = () => {
                 onMouseEnter={passwordVisible}
                 onMouseLeave={passwordInvisible}
               >
-                Eye button
+                <i className="fas fa-eye"></i>
               </button>
+              </div>
+              
             </div>
             <div className="flex justify-between">
               <label>
@@ -55,7 +58,7 @@ const Login = () => {
                 <span className="ml-1 ">Remember me</span>
               </label>
               <div>
-                <a href="#">Forgot Password?</a>
+                <a href="forgotpass" className="hover:text-[#7f56d9]">Forgot Password?</a>
               </div>
             </div>
             <button

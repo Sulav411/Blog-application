@@ -102,7 +102,7 @@ const Signuppage = () => {
         {/* Footer */}
         <p className="text-sm text-gray-500 text-center mt-6">
           Already have an account?{" "}
-          <a href="#" className="text-[#7f56d9] font-medium hover:underline">
+          <a href="login" className="text-[#7f56d9] font-medium hover:underline">
             Sign in
           </a>
         </p>
