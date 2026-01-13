@@ -1,5 +1,7 @@
+import { useState } from "react";
 import TodoList from "../components/TodoList";
 import NewTodo from "../components/NewTodo";
+
 
 const TodoPage = () => {
   const [toggleForm, setToggleForm] = useState(false);
@@ -41,7 +43,7 @@ const TodoPage = () => {
       <div className="p-8 bg-white my-6 rounded">
         <TodoList todos={todos} onDelete={deleteTodoHandler}/>
       </div>
-      
+
     </div>
   );
 };
