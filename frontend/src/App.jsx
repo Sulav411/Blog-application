@@ -6,6 +6,10 @@ import TodoPage from "./todos/pages/TodoPage.jsx";
 import CounterPage from "./todos/pages/CounterPage.jsx";
 import Forgotpass from "./pages/Forgotpass.jsx";
 import Header from "./components/Header.jsx";
+import Otp from "./pages/otp.jsx";
+import Resetsuccess from "./pages/Resetsuccess.jsx";  
+import NewPassword from "./pages/NewPassword.jsx";
+
 
 const App = () => {
   return (
@@ -18,6 +22,9 @@ const App = () => {
         <Route path="/todos" element={<TodoPage />} />
         <Route path="/counter" element={<CounterPage />} />
         <Route path="/forgotpass" element={<Forgotpass />} />
+        <Route path="/otp" element={<Otp />} />
+        <Route path="/resetsuccess" element={<Resetsuccess />} />
+        <Route path="/newpassword" element={<NewPassword />} />
       </Routes>
     </>
   );
