@@ -47,7 +47,7 @@ const Login = () => {
                 onMouseEnter={passwordVisible}
                 onMouseLeave={passwordInvisible}
               >
-                <i className="fas fa-eye"></i>
+                <i className={`fas ${showPassword? "fa-eye-slash": "fa-eye"} cursor-pointer opacity-70 `}></i>
               </button>
               </div>
               
@@ -62,7 +62,7 @@ const Login = () => {
               </div>
             </div>
             <button
-              className="w-full bg-[#7F56D9] text-white py-2 rounded-lg hover:bg-[#463272] mt-4"
+              className="w-full bg-[#7F56D9] text-white py-2 rounded-lg hover:bg-[#463272]  mt-4"
               type="submit"
             >
               <a href="/" className="text-[16px]">

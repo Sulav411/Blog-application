@@ -10,7 +10,7 @@ const Forgotpass = () => {
                 <label className='mt-1'>
                     <input type="email" placeholder='example@gmail.com' className='border  px-3 py-2 rounded-lg w-full outline-none' />
                 </label>
-                <a href="" className='mt-6 border px-2 py-3 rounded-lg bg-[#7F56D9] text-white hover:bg-[#463272] text-center'>Send request reset link</a>
+                <a href="/otp" className='mt-6 border px-2 py-3 rounded-lg bg-[#7F56D9] text-white hover:bg-[#463272] text-center'>Send request reset link</a>
                 <a href="/login" className='mt-4 text-[#7F56D9] text-center'>Back to Login</a>
             </div>
         </div>

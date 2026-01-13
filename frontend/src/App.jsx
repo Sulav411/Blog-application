@@ -7,6 +7,9 @@ import CounterPage from "./todos/pages/CounterPage.jsx";
 import Forgotpass from "./pages/Forgotpass.jsx";
 import Header from "./components/Header.jsx";
 import Allblogs from "./pages/Allblogs.jsx";
+import Otp from "./pages/otp.jsx";
+import Resetsuccess from "./pages/Resetsuccess.jsx";  
+import NewPassword from "./pages/NewPassword.jsx";
 
 
 const App = () => {
@@ -21,6 +24,9 @@ const App = () => {
         <Route path="/counter" element={<CounterPage />} />
         <Route path="/forgotpass" element={<Forgotpass />} />
         <Route path="/allblogs" element={<Allblogs/>}/>
+        <Route path="/otp" element={<Otp />} />
+        <Route path="/resetsuccess" element={<Resetsuccess />} />
+        <Route path="/newpassword" element={<NewPassword />} />
       </Routes>
     </>
   );
