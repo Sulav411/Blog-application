@@ -3,7 +3,7 @@ import React from 'react'
 const Allblogs = () => {
   return (
     <>
-      <div className="mt-16 text-left">
+      <div className="mt-16 text-left w-[80%] mx-auto">
           <h3 className="text-2xl font-bold text-gray-900 mb-8">All blog posts</h3>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
